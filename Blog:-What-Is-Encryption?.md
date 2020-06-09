@@ -27,4 +27,5 @@ That includes hackers (and these companies [get hacked](https://www.cnet.com/how
 To protect users against such attacks, messaging apps (such as WhatsApp) have increasingly turned to the second way, E2EE. You might be familiar with it thanks to endless debates about whether citizens have access to it. In E2EE, the encryption is applied between the devices so that not even the company that runs the app can read messages sent between users.
 
 ![](https://martin.kleppmann.com/2015/11/end-to-end.png)
-_[CC-BY](https://martin.kleppmann.com/2015/11/10/investigatory-powers-bill.html)_****
+_[CC-BY](https://martin.kleppmann.com/2015/11/10/investigatory-powers-bill.html)_
+
